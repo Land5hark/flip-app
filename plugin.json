@@ -1,0 +1,8 @@
+{
+    "name": "Copy Extruder Settings",
+    "author": "Internal",
+    "version": "1.0.0",
+    "description": "Copy user-overridden settings from one extruder to another on multi-extruder printers.",
+    "api": "8.0.0",
+    "i18n-catalog": "cura"
+}
